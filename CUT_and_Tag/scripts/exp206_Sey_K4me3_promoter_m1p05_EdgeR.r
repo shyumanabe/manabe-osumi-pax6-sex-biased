@@ -1,5 +1,5 @@
 #2026.1.29
-setwd("~/Library/CloudStorage/Box-Box/Mai_Saeki/exp206_Sey_CT_Osumi/BAMscale_promoter_m1p05/BAMscale_promoter_K4me3_output")
+setwd("YOUR_PATH/")
 
 data <- read.table("exp206_Sey_K4me3_promoter_raw_coverages.txt", header=TRUE, sep="\t", quote="")
 data<-data[!duplicated(data$coordinate),] #
