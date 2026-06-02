@@ -1,3 +1,5 @@
+## Caution: You need to change the fpath variable to your own file path before running the code.
+
 fpath = 'PATH_FOR_COUNTDATA'
 dat <- read.delim(fpath, row.names=1)
 #head(dat)

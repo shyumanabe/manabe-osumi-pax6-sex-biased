@@ -2,6 +2,8 @@
 ## Overview
 Primary gene level-RNA-seq data analysis was performed at NIG (National Institute of Genetics) supercomputer system using Rhelixa RNA-seq analysis pipeline as following steps:  
 
+### Gene-level
+```
 [Versions]
  - FastQC v0.11.7
  - Trimmomatic v0.38
@@ -33,8 +35,10 @@ featureCounts -p -s 2 -T 4 -F GTF -t exon -g gene_id -a /lustre7/singularity/ima
 
 Please see NIG super computer sysytem "Rhelixa RNAseq pipline" for detail:  
 https://sc.ddbj.nig.ac.jp/advanced_guides/Rhelixa_RNAseq/  
+```
 
-Isoform level-RNA-seq analysis was performed by ourselves using salmon software.  
+### Transcript level
+Transcript (isoform) level-RNA-seq analysis was performed by ourselves using salmon software.  
 
 The transcript-level workflow starts with paired-end read filtering by `fastp`. The filtered FASTQ files are used directly by Salmon for isoform-level quantification, while HISAT2 and SAMtools are run as a separate alignment-preparation branch from the same filtered reads.
 
@@ -43,19 +47,26 @@ flowchart TD
     fastp["<b>transcript_level_fastp.sh</b><br/>filter paired-end reads with fastp"]
 
     fastp --> salmon["<b>transcript_level_salmon.sh</b><br/>quantify isoform-level expression with Salmon"]
+
+    salmon --> edgeR["<b>transcript_level_edgeR.r</b><br/>differential expression analysis at transcript level"]
     
     classDef script fill:#eef6ff,stroke:#2f6fed,stroke-width:2px,color:#000000;
-    class fastp,salmon script;
+    class fastp,salmon,edgeR script;
 ```
-
-
 
 ## Data availability
 Raw sequence data is available at DDBJ under accession number XXX  
 
-## Scripts
-### Isoform-level analysis by salmon
-- 
+## Scripts description
+### Gene-level analyses
+- `gene_level_edgeR.r`: Performs gene-level differential expression analysis with `edgeR`, including TMM normalization, CPM/logCPM export, sex comparisons, and Pax6 genotype comparisons.
+- `gene_level_iloo.r`: Runs iterative leave-one-out (`iLOO`) outlier detection on a gene count matrix and exports genes with detected outlier samples.
+- `George_PlosOne_2015_formatted.r`: Defines the `iLOO` function used by `gene_level_iloo.r` to identify count outliers with negative binomial or Poisson models.
+- `gene_level_PCA.py`: Performs PCA on selected gene-level expression data and saves PCA plots and coordinate tables.
+- `gene_level_UMAP.py`: Performs UMAP dimensionality reduction on all-gene CPM data and saves the resulting UMAP plot.
+- `gene_level_hie_clustering.py`: Selects genes by DEG thresholds and generates hierarchical clustering heatmaps from CPM values.
 
-
-## Script descriptions
+### Isoform-level analyses by salmon
+- `transcript_level_fastp.sh`: Filters paired-end RNA-seq FASTQ files with `fastp` and writes filtered reads plus HTML/JSON quality reports.
+- `transcript_level_salmon.sh`: Quantifies transcript/isoform-level expression for each sample with `salmon quant` using filtered paired-end reads.
+- `transcript_level_edgeR.r`: Performs transcript-level differential expression analysis on the merged Salmon quantification matrix using `edgeR` GLM models.
