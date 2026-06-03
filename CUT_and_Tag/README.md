@@ -66,3 +66,10 @@ Raw read data for CUT&Tag analysis in the paper is available at DDBJ under acces
 - `diffreps_notNorm_260130.sh`: Run `diffReps` for differential peak analysis on H3K4me3 BED files, comparing `Sey_F` vs `Sey_M` without additional normalization.
 - `exp206_Sey_K4me3_promoter_m1p05_EdgeR.r`: Perform differential analysis on K4me3 promoter coverage using `TCC`/`edgeR`, including six-group comparisons, female-group comparisons, and `Sey_F` vs `Sey_M` contrasts, and output results and a volcano-like plot.
 - `rename_bam_bai.sh`: Rename BAM and BAI files to standardized sample names; includes sample-specific file renaming for alignment and downstream data organization.
+
+## Usage
+### Requirement
+- 
+
+> [!WARNING]
+> Please replace local paths in scripts with paths to your local data and reference files.

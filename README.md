@@ -12,7 +12,7 @@ The raw sequence data are available at XXXX
 
 ## Usage
 > [!WARNING]
-> Please replace local paths in scripts with paths to your own data and reference files.
+> Please replace local paths in scripts with paths to your local data and reference files.
 
 ## Environment and reproducibility
 The scripts in this repository were written for command-line execution with shell scripts, R scripts, and Python scripts. The exact versions used in the original analyses should be recorded when rerunning the workflow. The NIG/Rhelixa RNA-seq pipeline described in `RNA_seq/README.md` was run externally and is not included in the software list below.

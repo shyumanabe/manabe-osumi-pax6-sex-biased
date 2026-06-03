@@ -70,3 +70,9 @@ Raw sequence data is available at DDBJ under accession number XXX
 - `transcript_level_fastp.sh`: Filters paired-end RNA-seq FASTQ files with `fastp` and writes filtered reads plus HTML/JSON quality reports.
 - `transcript_level_salmon.sh`: Quantifies transcript/isoform-level expression for each sample with `salmon quant` using filtered paired-end reads.
 - `transcript_level_edgeR.r`: Performs transcript-level differential expression analysis on the merged Salmon quantification matrix using `edgeR` GLM models.
+
+## Usage
+> [!WARNING]
+> Please replace local paths in scripts with paths to your local data and reference files.
+
+Please execute `conda create -f environemt.yml` and run each script
