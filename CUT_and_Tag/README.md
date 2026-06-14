@@ -34,7 +34,7 @@ flowchart TD
         bed_fseq --> h3k4_bed["H3K4me3 rmblack BED files"]
         bed_fseq --> fseq_peaks["Fseq peak BED files<br/>*_fseq_t5 to *_fseq_t10"]
         h3k4_bed --> diffreps["<b>diffreps_notNorm_260130.sh</b><br/>compare Sey_F vs Sey_M H3K4me3 peaks<br/>diffReps without additional normalization"]
-        fseq_peaks --> diffreps
+     
         diffreps --> diffreps_out["exp206_diffreps_read_notNorm.txt"]
 
         corrected_bam --> merge_bigwig["<b>bam_merge_bigwig.sh</b><br/>merge H3K4me3 biological replicates by condition<br/>index merged BAM<br/>make CPM-normalized BigWig"]
