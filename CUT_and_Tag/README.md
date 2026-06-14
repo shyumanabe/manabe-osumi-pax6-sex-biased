@@ -34,6 +34,7 @@ flowchart TD
         bed_fseq --> h3k4_bed["H3K4me3 rmblack BED files"]
         bed_fseq --> fseq_peaks["Fseq peak BED files<br/>*_fseq_t5 to *_fseq_t10"]
         h3k4_bed --> diffreps["<b>diffreps_notNorm_260130.sh</b><br/>compare Sey_F vs Sey_M H3K4me3 peaks<br/>diffReps without additional normalization"]
+        fseq_peaks --> diffreps
         diffreps --> diffreps_out["exp206_diffreps_read_notNorm.txt"]
 
         corrected_bam --> merge_bigwig["<b>bam_merge_bigwig.sh</b><br/>merge H3K4me3 biological replicates by condition<br/>index merged BAM<br/>make CPM-normalized BigWig"]
@@ -68,8 +69,20 @@ Raw read data for CUT&Tag analysis in the paper is available at DDBJ under acces
 - `rename_bam_bai.sh`: Rename BAM and BAI files to standardized sample names; includes sample-specific file renaming for alignment and downstream data organization.
 
 ## Usage
-### Requirement
-- 
-
 > [!WARNING]
 > Please replace local paths in scripts with paths to your local data and reference files.
+
+### Requirement (see our manuscripts for the version information)
+- Bash/POSIX shell and standard Unix command-line utilities (`mv`, `mkdir`, `cat`, `grep`, `awk`, `gunzip`)
+- FastQC
+- cutadapt
+- Bowtie2
+- SAMtools
+- BEDTools
+- deepTools (`bamCoverage`)
+- Fseq
+- Perl and diffReps
+- BAMscale
+- R with the `TCC` package and its `edgeR` backend
+
+

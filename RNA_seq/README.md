@@ -48,7 +48,9 @@ flowchart TD
 
     fastp --> salmon["<b>transcript_level_salmon.sh</b><br/>quantify isoform-level expression with Salmon"]
 
-    salmon --> edgeR["<b>transcript_level_edgeR.r</b><br/>differential expression analysis at transcript level"]
+    salmon --> manual["Manually integrate salmon outputs"]
+
+    manual --> edgeR["<b>transcript_level_edgeR.r</b><br/>differential expression analysis at transcript level"]
     
     classDef script fill:#eef6ff,stroke:#2f6fed,stroke-width:2px,color:#000000;
     class fastp,salmon,edgeR script;
@@ -76,3 +78,18 @@ Raw sequence data is available at DDBJ under accession number XXX
 > Please replace local paths in scripts with paths to your local data and reference files.
 
 Please execute `conda create -f environemt.yml` and run each script
+
+### Requirement (see our manuscripts for the version information)
+- Bash/POSIX shell and standard Unix command-line utilities
+- Conda
+- Rhelixa RNA-seq analysis pipeline on NIG (National Institute of Genetics) supercomputer system
+    - FastQC
+    - Java and Trimmomatic
+    - RSeQC (`infer_experiment.py`)
+    - HISAT2
+    - SAMtools
+    - featureCounts
+- fastp
+- Salmon
+- R
+- Python
