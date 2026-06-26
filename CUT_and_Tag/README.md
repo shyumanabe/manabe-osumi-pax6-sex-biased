@@ -52,8 +52,8 @@ flowchart TD
 
 
 ## Data availability
-Raw read data for CUT&Tag analysis in the paper is available at DDBJ under accession number XXXXXX.  
-（この文は後で削除）それぞれのスクリプトを順に実行することで解析が進行するように並べています。
+Raw read data for CUT&Tag analysis in the paper is available at DDBJ under accession number PRJDB37690  
+
 
 ## Script descriptions
 - `rename_fastqc.sh`: Rename raw FASTQ files from sequencing lane/sample IDs to meaningful sample names including condition, sex, replicate, and antibody.

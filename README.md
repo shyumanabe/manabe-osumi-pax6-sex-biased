@@ -1,6 +1,7 @@
 # manabe-osumi-pax6-sex-biased
 ## About
 - This repository shares the scripts used in Manabe, Osumi et al., 2026.
+- https://www.biorxiv.org/content/10.1101/2025.10.19.683266v1
 - This project contains two omics data: bulk RNA-seq and CUT&Tag.
 - Bulk RNA-seq data are derived from both sexes of WT, Pax6 mutant heterozygote (Sey/+) and homozygote (Sey/Sey) embryonic telencephalon at E14.5.
 - CUT&Tag data are derived from both sexes of WT, Pax6 mutant heterozygote (Sey/+) and homozygote (Sey/Sey) embryonic dorsal cortex at E14.5.
@@ -8,7 +9,8 @@
 Please see each directory to check the scripts used for the analyses
 
 ## Data availability
-The raw sequence data are available at XXXX
+- Raw read data for RNA-seq analysis in the paper is available at DDBJ under accession number PRJDB37737
+- Raw read data for CUT&Tag analysis in the paper is available at DDBJ under accession number PRJDB37690
 
 ## Usage
 > [!WARNING]
@@ -30,11 +32,11 @@ The scripts in this repository were written for command-line execution with shel
 The RNA-seq scripts in `RNA_seq/scripts_transcript_level` and `RNA_seq/scripts_gene_level` require:
 
 - CLI tools:
-  - `fastp`
-  - `salmon`
-- R packages:
-  - `edgeR`
-- Python packages:
+  - `fastp (v1.10.3)`
+  - `salmon (v1.10.3)`
+- R (v4.3.3) packages:
+  - `edgeR (v4.0.16)`
+- Python (v3.9.18) packages:
   - `numpy`
   - `pandas`
   - `matplotlib`
@@ -60,7 +62,7 @@ The CUT&Tag scripts in `CUT_and_Tag/scripts` require:
   - standard Unix utilities such as `gzip`/`gunzip`, `grep`, `awk`, `cat`, `mv`, and `mkdir`
 - R packages:
   - `TCC`
-  - `edgeR`
+  - `edgeR (v4.0.16)`
 
 ### Input data
 - RNA-seq raw paired-end FASTQ files are required for transcript-level filtering and Salmon quantification.

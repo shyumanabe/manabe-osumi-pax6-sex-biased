@@ -57,7 +57,7 @@ flowchart TD
 ```
 
 ## Data availability
-Raw sequence data is available at DDBJ under accession number XXX  
+Raw read data for RNA-seq analysis in the paper is available at DDBJ under accession number PRJDB37737  
 
 ## Scripts description
 ### Gene-level analyses
@@ -82,14 +82,15 @@ Please execute `conda create -f environemt.yml` and run each script
 ### Requirement (see our manuscripts for the version information)
 - Bash/POSIX shell and standard Unix command-line utilities
 - Conda
-- Rhelixa RNA-seq analysis pipeline on NIG (National Institute of Genetics) supercomputer system
+- Rhelixa RNA-seq analysis pipeline on NIG (National Institute of Genetics) supercomputer system (please see　https://sc.ddbj.nig.ac.jp/advanced_guides/Rhelixa_RNAseq/ for detailed information)
     - FastQC
     - Java and Trimmomatic
     - RSeQC (`infer_experiment.py`)
     - HISAT2
     - SAMtools
     - featureCounts
-- fastp
-- Salmon
-- R
-- Python
+- fastp (v1.10.3)
+- Salmon (v1.10.3)
+- R (v4.3.3)
+    - edgeR (v4.0.16)
+- Python (v3.9.18)
