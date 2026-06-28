@@ -1,12 +1,18 @@
 # manabe-osumi-pax6-sex-biased
 ## About
 - This repository shares the scripts used in Manabe, Osumi et al., 2026.
-- https://www.biorxiv.org/content/10.1101/2025.10.19.683266v1
 - This project contains two omics data: bulk RNA-seq and CUT&Tag.
 - Bulk RNA-seq data are derived from both sexes of WT, Pax6 mutant heterozygote (Sey/+) and homozygote (Sey/Sey) embryonic telencephalon at E14.5.
 - CUT&Tag data are derived from both sexes of WT, Pax6 mutant heterozygote (Sey/+) and homozygote (Sey/Sey) embryonic dorsal cortex at E14.5.
 
 Please see each directory to check the scripts used for the analyses
+
+## Citation
+If you use the code or data in this repository, please cite:  
+Manabe, S., Ochi, S., Kikkawa, T., Naher, S., Germeraad, J., Saeki, M., Yamada, K., Kosako, H., Kishi, Y., Sawasaki, T., & Osumi, N. (2025). “Sex-biased transcriptome in embryonic mouse cortices under Pax6 haploinsufficiency highlights Pbdc1 as a candidate regulator.”
+bioRxiv.  
+https://doi.org/10.1101/2025.10.19.683266
+
 
 ## Data availability
 - Raw read data for RNA-seq analysis in the paper is available at DDBJ under accession number PRJDB37737
