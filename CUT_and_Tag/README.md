@@ -72,17 +72,17 @@ Raw read data for CUT&Tag analysis in the paper is available at DDBJ under acces
 > [!WARNING]
 > Please replace local paths in scripts with paths to your local data and reference files.
 
-### Requirement (see our manuscripts for the version information)
+### Requirement
 - Bash/POSIX shell and standard Unix command-line utilities (`mv`, `mkdir`, `cat`, `grep`, `awk`, `gunzip`)
-- FastQC
-- cutadapt
-- Bowtie2
-- SAMtools
-- BEDTools
-- deepTools (`bamCoverage`)
-- Fseq
-- Perl and diffReps
-- BAMscale
-- R with the `TCC` package and its `edgeR` backend
+- FastQC (v0.11.8)
+- cutadapt (v2.6)
+- Bowtie2 (v2.3.5.1)
+- SAMtools (v1.9)
+- BEDTools (v2.29.0)
+- deepTools (`bamCoverage (v3.3.1)`)
+- Fseq (v1.84)
+- Perl and diffReps(v1.55.4)
+- BAMscale (v1.0)
+- R with the `TCC (v1.38.0)` package and its `edgeR (v3.40.2)` backend
 
 

@@ -56,19 +56,19 @@ The RNA-seq scripts in `RNA_seq/scripts_transcript_level` and `RNA_seq/scripts_g
 The CUT&Tag scripts in `CUT_and_Tag/scripts` require:
 
 - CLI tools:
-  - `FastQC`
-  - `cutadapt`
-  - `Bowtie2`
-  - `SAMtools`
-  - `BEDTools`
-  - `deepTools` (`bamCoverage`)
-  - `Fseq`
-  - `BAMscale`
-  - `diffReps`
+  - `FastQC (v0.11.8)`
+  - `cutadapt (v2.6)`
+  - `Bowtie2 (v2.3.5.1)`
+  - `SAMtools (v1.9)`
+  - `BEDTools (v2.29.0)`
+  - `deepTools` (`bamCoverage (v3.3.1)`)
+  - `Fseq (v1.84)`
+  - `BAMscale (v1.0)`
+  - `diffReps (v1.55.4)`
   - standard Unix utilities such as `gzip`/`gunzip`, `grep`, `awk`, `cat`, `mv`, and `mkdir`
 - R packages:
-  - `TCC`
-  - `edgeR (v4.0.16)`
+  - `TCC (v1.38.0)`
+  - `edgeR (v3.40.2)`
 
 ### Input data
 - RNA-seq raw paired-end FASTQ files are required for transcript-level filtering and Salmon quantification.

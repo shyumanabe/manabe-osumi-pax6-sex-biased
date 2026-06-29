@@ -82,7 +82,7 @@ Please execute `conda create -f environemt.yml` and run each script
 ### Requirement (see our manuscripts for the version information)
 - Bash/POSIX shell and standard Unix command-line utilities
 - Conda
-- Rhelixa RNA-seq analysis pipeline on NIG (National Institute of Genetics) supercomputer system (please see　https://sc.ddbj.nig.ac.jp/advanced_guides/Rhelixa_RNAseq/ for detailed information)
+- Rhelixa RNA-seq analysis pipeline on NIG (National Institute of Genetics) supercomputer system (please see　https://sc.ddbj.nig.ac.jp/advanced_guides/Rhelixa_RNAseq/ for version and detailed information)
     - FastQC
     - Java and Trimmomatic
     - RSeQC (`infer_experiment.py`)
